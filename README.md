@@ -121,6 +121,10 @@ Some of the tools and technologies currently included in my learning environment
 - Google Lens (image search)
 - TinEye (reverse image search)
 - FaceCheck.ID (self-audit of my own photos only)
+- SpiderFoot (OSINT automation — complementary mini-lab)
+- TorBot (dark-web crawling — short session)
+- Robin (AI-assisted dark-web OSINT — short session)
+- Airplanes.live (flight tracking and GEOINT — short session)
 
 ### Development & Scripting
 - Bash
