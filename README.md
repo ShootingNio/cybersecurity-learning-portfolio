@@ -125,6 +125,7 @@ Some of the tools and technologies currently included in my learning environment
 - TorBot (dark-web crawling — short session)
 - Robin (AI-assisted dark-web OSINT — short session)
 - Airplanes.live (flight tracking and GEOINT — short session)
+- God's Eye View (GEOINT 3D globe fusing public feeds — short session; public data only, no people search or facial recognition)
 
 ### Development & Scripting
 - Bash
